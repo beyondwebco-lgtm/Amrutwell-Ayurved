@@ -7,6 +7,7 @@ import { clinicConfig } from "@/config/clinic";
 import { aboutPageData } from "@/data/about";
 import { PageBanner } from "@/components/layout/PageBanner";
 import { Reveal, ImageMaskReveal } from "@/components/motion/MotionPrimitives";
+import { ClinicGallerySection } from "@/components/sections/ClinicGallerySection";
 import { FinalCta } from "@/components/sections/FinalCta";
 
 export const metadata: Metadata = createPageMetadata({
@@ -199,19 +200,19 @@ export default function AboutPage() {
             </div>
 
             <div className="lg:col-span-5 space-y-4">
-              <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-forest/12 bg-botanical">
+              <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl border border-forest/12 bg-botanical">
                 <Image
-                  src="/images/panchakarma/panchakarma-suite.webp"
-                  alt="Representative traditional Ayurvedic Panchakarma therapy setting"
+                  src="/images/gallery/shirodhara-swedana-suite.webp"
+                  alt="Amrutwell Ayurved Panchakarma suite with Shirodhara and Swedana chamber"
                   fill
                   sizes="(max-width: 1024px) 100vw, 40vw"
                   className="object-cover"
                 />
               </div>
-              <div className="relative aspect-[16/9] w-full overflow-hidden rounded-2xl border border-forest/12 bg-botanical">
+              <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-forest/12 bg-botanical">
                 <Image
-                  src="/images/panchakarma/herbal-oils-vessels.webp"
-                  alt="Traditional Ayurvedic herbal oils and preparation vessels"
+                  src="/images/gallery/clinic-therapy-room.webp"
+                  alt="Amrutwell Ayurved private Ayurvedic therapy room"
                   fill
                   sizes="(max-width: 1024px) 100vw, 40vw"
                   className="object-cover"
@@ -221,6 +222,8 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      <ClinicGallerySection />
 
       <FinalCta />
     </>

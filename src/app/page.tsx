@@ -7,6 +7,7 @@ import { TrustBar } from "@/components/sections/TrustBar";
 import { AboutSplit } from "@/components/sections/AboutSplit";
 import { SpecialisationsSection } from "@/components/sections/SpecialisationsSection";
 import { ApproachTimeline } from "@/components/sections/ApproachTimeline";
+import { ClinicGallerySection } from "@/components/sections/ClinicGallerySection";
 import { ProductsShowcaseCarousel } from "@/components/sections/ProductsShowcaseCarousel";
 import { WhyChooseSection } from "@/components/sections/WhyChooseSection";
 import { TestimonialsSection } from "@/components/sections/TestimonialsSection";
@@ -26,6 +27,7 @@ export default function HomePage() {
       <Hero />
       <TrustBar />
       <AboutSplit />
+      <ClinicGallerySection />
       <SpecialisationsSection />
       <ApproachTimeline />
       <ProductsShowcaseCarousel />

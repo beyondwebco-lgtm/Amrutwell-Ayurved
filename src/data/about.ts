@@ -28,5 +28,5 @@ export const aboutPageData = {
   vision:
     "To be a trusted sanctuary for holistic well-being where classical Ayurvedic wisdom supports balanced, sustainable health in modern daily life.",
   environmentNotice:
-    "Note on Photography: Visuals across this website reflect authentic Ayurvedic ingredients, herbal preparations, and traditional therapy settings. Verified photographs of the clinic interior and practitioner portrait will be updated once supplied by Amrutwell Ayurved.",
+    "Explore our clinic’s actual Panchakarma and therapy rooms in the gallery below. A verified practitioner portrait will be added once supplied by Amrutwell Ayurved.",
 } as const;

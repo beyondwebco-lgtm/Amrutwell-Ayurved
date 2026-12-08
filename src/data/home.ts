@@ -60,8 +60,8 @@ export const specialisationsData: SpecialisationCardData[] = [
     description:
       "Traditional five-fold Ayurvedic procedures guided by individual Prakriti and clinical assessment before every plan.",
     href: "/panchakarma",
-    imageSrc: "/images/panchakarma/panchakarma-suite.webp",
-    imageAlt: "Serene traditional Ayurvedic Panchakarma therapy room with seasoned wooden treatment table and natural light",
+    imageSrc: "/images/gallery/panchakarma-droni-room.webp",
+    imageAlt: "Amrutwell Ayurved traditional Panchakarma wooden droni therapy suite",
   },
   {
     id: "skin-care",

@@ -15,8 +15,8 @@ export const panchakarmaPageData = {
   intro:
     "Panchakarma is one of Ayurveda’s most respected classical frameworks—comprising five distinct restorative procedures traditionally aimed at re-establishing internal harmony. At Amrutwell Ayurved, every Panchakarma recommendation begins with a thorough individual assessment rather than a one-size-fits-all package.",
   heroImage: {
-    src: "/images/panchakarma/panchakarma-suite.webp",
-    alt: "Traditional Ayurvedic Panchakarma therapy room with seasoned wooden treatment table and calm lighting",
+    src: "/images/gallery/shirodhara-swedana-suite.webp",
+    alt: "Amrutwell Ayurved Panchakarma suite featuring wooden droni, brass Shirodhara vessel, and Swedana chamber",
   },
   vesselsImage: {
     src: "/images/panchakarma/herbal-oils-vessels.webp",
