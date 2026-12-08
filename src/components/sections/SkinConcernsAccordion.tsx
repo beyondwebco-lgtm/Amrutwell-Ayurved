@@ -34,7 +34,7 @@ export function SkinConcernsAccordion({
                 aria-expanded={isOpen}
                 aria-controls={panelId}
                 onClick={() => setOpenId(isOpen ? "" : condition.id)}
-                className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left transition-colors hover:bg-ivory/80 sm:px-8"
+                className="flex w-full items-center justify-between gap-4 px-4 py-4 text-left transition-colors hover:bg-ivory/80 sm:px-8 sm:py-5"
               >
                 <div>
                   <span className="font-serif text-2xl font-semibold text-forest sm:text-3xl">

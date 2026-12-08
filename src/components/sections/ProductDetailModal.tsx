@@ -47,7 +47,7 @@ export function ProductDetailModal({ product, onClose }: ProductDetailModalProps
             exit={{ opacity: 0, scale: 0.96, y: 8 }}
             transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
             onClick={(e) => e.stopPropagation()}
-            className="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-3xl border border-forest/15 bg-ivory shadow-2xl"
+            className="relative max-h-[92dvh] w-full max-w-2xl overflow-y-auto rounded-3xl border border-forest/15 bg-ivory shadow-2xl"
           >
             <button
               type="button"
@@ -59,7 +59,7 @@ export function ProductDetailModal({ product, onClose }: ProductDetailModalProps
             </button>
 
             <div className="grid grid-cols-1 md:grid-cols-2">
-              <div className="relative aspect-square w-full bg-botanical">
+              <div className="relative aspect-[4/3] w-full bg-botanical md:aspect-auto md:min-h-[360px]">
                 <Image
                   src={product.imageSrc}
                   alt={product.imageAlt}

@@ -51,7 +51,7 @@ export function Hero() {
         className="pointer-events-none absolute bottom-10 right-1/3 -z-10 hidden h-28 w-28 text-sage/25 md:block"
       />
 
-      <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-24 lg:px-8 lg:py-32">
+      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-22 lg:px-8 lg:py-28 2xl:py-36">
         <div className="max-w-2xl">
           <motion.div
             initial={prefersReduced ? false : { opacity: 0, y: 12 }}
@@ -67,7 +67,7 @@ export function Hero() {
             initial={prefersReduced ? false : { opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
-            className="mt-6 font-serif text-4xl font-semibold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl"
+            className="mt-6 font-serif text-[clamp(2.15rem,5vw,3.75rem)] font-semibold leading-[1.08] tracking-tight text-white"
           >
             {heroData.heading}
           </motion.h1>

@@ -64,7 +64,7 @@ export function Header() {
           : "border-b border-forest/8 bg-ivory/90 backdrop-blur-sm"
       }`}
     >
-      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-[72px] sm:h-20 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
         {/* Brand Identity */}
         <Link
           href="/"
@@ -76,12 +76,12 @@ export function Header() {
             width={1024}
             height={341}
             priority
-            className="h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.02] sm:h-14"
+            className="h-10 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.02] sm:h-12 xl:h-14"
           />
         </Link>
 
         {/* Single-line Desktop Navigation */}
-        <nav aria-label="Primary Navigation" className="hidden lg:flex lg:items-center lg:gap-6 xl:gap-8">
+        <nav aria-label="Primary Navigation" className="hidden lg:flex lg:items-center lg:gap-4 xl:gap-7">
           {mainNavigation.map((item) => {
             const active = isRouteActive(item.href);
 
@@ -98,7 +98,7 @@ export function Header() {
                     <Link
                       href={item.href}
                       data-active={active}
-                      className={`nav-link-underline whitespace-nowrap text-sm font-medium transition-colors ${
+                      className={`nav-link-underline whitespace-nowrap text-[13px] xl:text-sm font-medium transition-colors ${
                         active
                           ? "text-forest font-semibold"
                           : "text-charcoal hover:text-forest"
@@ -176,7 +176,7 @@ export function Header() {
                 key={item.href}
                 href={item.href}
                 data-active={active}
-                className={`nav-link-underline whitespace-nowrap text-sm font-medium transition-colors ${
+                className={`nav-link-underline whitespace-nowrap text-[13px] xl:text-sm font-medium transition-colors ${
                   active
                     ? "text-forest font-semibold"
                     : "text-charcoal hover:text-forest"
@@ -189,7 +189,7 @@ export function Header() {
 
           <Link
             href="/book-consultation"
-            className="inline-flex shrink-0 items-center gap-2 whitespace-nowrap rounded-full bg-forest px-5 py-2.5 text-sm font-medium text-white shadow-sm transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-0.5 hover:bg-forest-dark hover:shadow-md active:translate-y-0"
+            className="inline-flex shrink-0 items-center gap-2 whitespace-nowrap rounded-full bg-forest px-4 py-2.5 xl:px-5 text-[13px] xl:text-sm font-medium text-white shadow-sm transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-0.5 hover:bg-forest-dark hover:shadow-md active:translate-y-0"
           >
             <CalendarCheck className="h-4 w-4 text-gold" aria-hidden="true" />
             <span>Book Consultation</span>
@@ -224,7 +224,7 @@ export function Header() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden border-t border-forest/10 bg-ivory lg:hidden"
+            className="max-h-[calc(100dvh-4.5rem)] overflow-y-auto border-t border-forest/10 bg-ivory lg:hidden"
           >
             <nav aria-label="Mobile Navigation" className="mx-auto max-w-7xl space-y-1 px-4 py-5 sm:px-6">
               {mainNavigation.map((item) => {

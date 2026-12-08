@@ -6,7 +6,7 @@ import { footerNavigation } from "@/config/navigation";
 
 export function Footer() {
   return (
-    <footer className="border-t border-forest/15 bg-forest text-ivory pb-20 lg:pb-0">
+    <footer className="border-t border-forest/15 bg-forest text-ivory pb-24 lg:pb-0">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Brand Column */}

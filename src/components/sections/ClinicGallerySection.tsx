@@ -101,7 +101,7 @@ export function ClinicGallerySection({
                 type="button"
                 onClick={() => setSelectedIndex(idx)}
                 aria-label={`Open full view of ${item.title}`}
-                className={`relative w-full overflow-hidden bg-botanical text-left ${item.aspectClass}`}
+                className="relative w-full overflow-hidden bg-botanical text-left aspect-[16/10] md:aspect-auto md:h-64 lg:h-72 xl:h-80"
               >
                 <Image
                   src={item.imageSrc}
@@ -155,7 +155,7 @@ export function ClinicGallerySection({
               exit={{ opacity: 0, scale: 0.96, y: 8 }}
               transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
               onClick={(e) => e.stopPropagation()}
-              className="relative w-full max-w-4xl overflow-hidden rounded-3xl border border-white/15 bg-ivory shadow-2xl"
+              className="relative max-h-[92dvh] w-full max-w-4xl overflow-y-auto rounded-3xl border border-white/15 bg-ivory shadow-2xl"
             >
               <div className="flex items-center justify-between border-b border-forest/10 px-5 py-3.5 sm:px-6">
                 <div>
@@ -180,7 +180,7 @@ export function ClinicGallerySection({
                 </button>
               </div>
 
-              <div className="relative aspect-[16/10] w-full bg-charcoal/95">
+              <div className="relative h-[46dvh] w-full bg-charcoal/95 sm:h-[58dvh]">
                 <Image
                   src={activeItem.imageSrc}
                   alt={activeItem.imageAlt}

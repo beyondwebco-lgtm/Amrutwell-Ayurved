@@ -66,7 +66,7 @@ export function ProductsShowcaseCarousel() {
             <Link
               key={cat.title}
               href={`/products?category=${encodeURIComponent(cat.filterGroup)}`}
-              className="group relative flex w-[280px] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-forest/12 bg-white transition-all duration-300 hover:-translate-y-1 hover:border-forest/30 hover:shadow-md sm:w-[310px]"
+              className="group relative flex w-[260px] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-forest/12 bg-white transition-all duration-300 hover:-translate-y-1 hover:border-forest/30 hover:shadow-md sm:w-[300px] lg:w-[320px]"
             >
               <div className="relative aspect-square w-full overflow-hidden bg-botanical">
                 <Image

@@ -208,7 +208,7 @@ function ConsultationFormInner({
               placeholder="Enter your full name"
               aria-invalid={Boolean(errors.fullName)}
               aria-describedby={errors.fullName ? "fullName-error" : undefined}
-              className="mt-1.5 w-full rounded-xl border border-forest/20 bg-ivory/60 px-4 py-3 text-sm text-charcoal placeholder:text-charcoal/45 focus:border-forest focus:bg-white focus:outline-none"
+              className="mt-1.5 w-full rounded-xl border border-forest/20 bg-ivory/60 px-4 py-3 text-base text-charcoal placeholder:text-charcoal/45 focus:border-forest focus:bg-white focus:outline-none sm:text-sm"
             />
             {errors.fullName && (
               <p
@@ -237,12 +237,12 @@ function ConsultationFormInner({
               maxLength={20}
               value={mobileNumber}
               onChange={(e) => setMobileNumber(e.target.value)}
-              placeholder="e.g. +91 98XXX XXXXX"
+              placeholder="Enter 10-digit mobile number"
               aria-invalid={Boolean(errors.mobileNumber)}
               aria-describedby={
                 errors.mobileNumber ? "mobileNumber-error" : undefined
               }
-              className="mt-1.5 w-full rounded-xl border border-forest/20 bg-ivory/60 px-4 py-3 text-sm text-charcoal placeholder:text-charcoal/45 focus:border-forest focus:bg-white focus:outline-none"
+              className="mt-1.5 w-full rounded-xl border border-forest/20 bg-ivory/60 px-4 py-3 text-base text-charcoal placeholder:text-charcoal/45 focus:border-forest focus:bg-white focus:outline-none sm:text-sm"
             />
             {errors.mobileNumber && (
               <p
@@ -269,7 +269,7 @@ function ConsultationFormInner({
             value={category}
             onChange={(e) => setCategory(e.target.value as ConsultationCategory)}
             aria-invalid={Boolean(errors.category)}
-            className="mt-1.5 w-full rounded-xl border border-forest/20 bg-ivory/60 px-4 py-3 text-sm text-charcoal focus:border-forest focus:bg-white focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-forest/20 bg-ivory/60 px-4 py-3 text-base text-charcoal focus:border-forest focus:bg-white focus:outline-none sm:text-sm"
           >
             {CONSULTATION_CATEGORIES.map((item) => (
               <option key={item} value={item}>
@@ -299,7 +299,7 @@ function ConsultationFormInner({
               aria-describedby={
                 errors.preferredDate ? "preferredDate-error" : undefined
               }
-              className="mt-1.5 w-full rounded-xl border border-forest/20 bg-ivory/60 px-4 py-3 text-sm text-charcoal focus:border-forest focus:bg-white focus:outline-none"
+              className="mt-1.5 w-full rounded-xl border border-forest/20 bg-ivory/60 px-4 py-3 text-base text-charcoal focus:border-forest focus:bg-white focus:outline-none sm:text-sm"
             />
             {errors.preferredDate && (
               <p
@@ -325,7 +325,7 @@ function ConsultationFormInner({
               value={preferredTime}
               onChange={(e) => setPreferredTime(e.target.value)}
               aria-invalid={Boolean(errors.preferredTime)}
-              className="mt-1.5 w-full rounded-xl border border-forest/20 bg-ivory/60 px-4 py-3 text-sm text-charcoal focus:border-forest focus:bg-white focus:outline-none"
+              className="mt-1.5 w-full rounded-xl border border-forest/20 bg-ivory/60 px-4 py-3 text-base text-charcoal focus:border-forest focus:bg-white focus:outline-none sm:text-sm"
             >
               {PREFERRED_TIMES.map((slot) => (
                 <option key={slot} value={slot}>

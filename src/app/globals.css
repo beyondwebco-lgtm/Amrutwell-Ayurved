@@ -30,6 +30,7 @@ html {
   scroll-behavior: smooth;
   background-color: #FAF8F0;
   color: #252D28;
+  overflow-x: clip;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -42,7 +43,7 @@ body {
   background-color: #FAF8F0;
   color: #252D28;
   font-family: var(--font-manrope), system-ui, -apple-system, sans-serif;
-  overflow-x: hidden;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
