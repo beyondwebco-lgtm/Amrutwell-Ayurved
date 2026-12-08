@@ -34,10 +34,10 @@ export const clinicConfig = {
      * Replace these clinic contact fields with verified clinic phone, WhatsApp,
      * email, address, and Google Maps URL before final launch.
      */
-    phoneDisplay: "+91 98200 00000",
-    phoneHref: "tel:+919820000000",
-    whatsappNumber: "919820000000",
-    whatsappDisplay: "+91 98200 00000",
+    phoneDisplay: "+91 7039205691",
+    phoneHref: "tel:+917039205691",
+    whatsappNumber: "917039205691",
+    whatsappDisplay: "+91 7039205691",
     email: "care@amrutwellayurved.com",
     addressLines: [
       "Amrutwell Ayurved Clinic",
